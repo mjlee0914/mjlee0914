@@ -1,11 +1,7 @@
 <p align="center">
   <a href="https://mjlee0914.github.io/sticker-playground/">
-    <img src="assets/sticker-1.png" alt="Black cat sticker" width="145">
-    <img src="assets/sticker-2.png" alt="Guitar cat sticker" width="145">
-    <img src="assets/sticker-3.png" alt="Calico cat sticker" width="145">
-    <img src="assets/sticker-4.png" alt="Fluffy cat sticker" width="145">
+    <img src="assets/sticker-playground-preview.png" alt="Play with the cat stickers" width="720">
   </a>
-  <br><a href="https://mjlee0914.github.io/sticker-playground/">✦ Play with the stickers ✦</a>
 </p>
 
 <h2 align="center">👩🏻‍💻 MJ Lee</h2>
