@@ -1,5 +1,11 @@
 <p align="center">
-  <img src="assets/laptop-typing-cat.gif" alt="Cat at the Keyboard, animated ASCII art" width="720">
+  <a href="https://mjlee0914.github.io/sticker-playground/">
+    <img src="assets/sticker-1.png" alt="Black cat sticker" width="145">
+    <img src="assets/sticker-2.png" alt="Guitar cat sticker" width="145">
+    <img src="assets/sticker-3.png" alt="Calico cat sticker" width="145">
+    <img src="assets/sticker-4.png" alt="Fluffy cat sticker" width="145">
+  </a>
+  <br><a href="https://mjlee0914.github.io/sticker-playground/">✦ Play with the stickers ✦</a>
 </p>
 
 <h2 align="center">👩🏻‍💻 MJ Lee</h2>
@@ -50,5 +56,3 @@ current_focus: "Turning what I learn into working projects"
 
 [![GitHub](https://img.shields.io/badge/GitHub-mjlee0914-181717?style=flat-square&logo=github)](https://github.com/mjlee0914)
 [![Blog](https://img.shields.io/badge/Blog-mjlee0914.github.io-077A7D?style=flat-square&logo=githubpages&logoColor=white)](https://mjlee0914.github.io/)
-
-<sub>Cat at the Keyboard ASCII art by <a href="https://www.ascii-magic.com/ascii/laptop-typing-cat">ASCII Magic</a> (MIT).</sub>
